@@ -97,13 +97,18 @@
   .project .num { color: var(--gold); font-weight: 900; font-size: 13px; letter-spacing: .12em; padding-top: 3px; }
   .project h4 { margin: 0 0 4px; font-size: 17px; }
   .project p { margin: 0; color: var(--muted); font-size: 14px; }
+  .cred-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 16px; align-items: start; }
+  .cred-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+  .cred-list li { color: #d7dae2; padding-left: 20px; position: relative; font-size: 14.5px; }
+  .cred-list li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: 11px; }
+  .cred-link-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
   footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); }
   .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
   .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
   @media (max-width: 760px) {
     .wrap { width: min(100% - 28px, var(--max)); }
     .hero { padding-top: 56px; }
-    .stats, .cards, .arch, .hero-grid { grid-template-columns: 1fr; }
+    .stats, .cards, .arch, .hero-grid, .cred-grid { grid-template-columns: 1fr; }
     .hero-panel { display: none; }
     .project { grid-template-columns: 1fr; gap: 4px; }
     nav { display: none; }
@@ -116,6 +121,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>CookieForge</span></a>
     <nav aria-label="Primary">
+      <a href="#credentials">Credentials</a>
       <a href="#work">Work</a>
       <a href="#systems">Systems</a>
       <a href="#approach">Approach</a>
@@ -130,11 +136,12 @@
       <div>
         <p class="eyebrow">CookieForge Studio · Solo engineering</p>
         <h1 id="hero-title">Reliable systems.<br><span>Playable games.</span><br>Automation that ships.</h1>
-        <p class="lede">I build self-hosted AI orchestration, polished Android games, and local media pipelines — with offline tests, explicit safety gates, and measurable results.</p>
+        <p class="lede">I'm an IT Operations &amp; Secure Infrastructure Specialist and solo builder. I bring a CompTIA / Azure / Linux foundation to self-hosted AI orchestration, polished Android games, and local media pipelines — with offline tests, safety gates, and measurable results.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#work">View selected work</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/emirkancetin/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://www.credly.com/users/emirkan-cetin" target="_blank" rel="noopener">Credly ↗</a>
           <a class="btn btn-ghost" href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn btn-ghost" href="mailto:cookieforge.studio@gmail.com">Contact</a>
         </div>
       </div>
       <aside class="hero-panel" aria-label="Current focus">
@@ -142,14 +149,51 @@
         <ul>
           <li><b>Ironline Bastion 0.21.0</b><span>Signed Android build · 366 tests · balance simulator</span></li>
           <li><b>Self-hosted agent platform</b><span>Skill routing · bounded subagents · autonomy gate</span></li>
+          <li><b>IT, cloud &amp; security foundation</b><span>CompTIA A+/Network+/Security+ · AZ-900 · RH124 · 39 credentials</span></li>
           <li><b>Short-form media factory</b><span>Content packs · render/QA loop · staged publishing</span></li>
         </ul>
       </aside>
     </div>
     <div class="stats" aria-label="Project highlights">
-      <div class="stat"><b>3,100+</b><span>offline automation tests / 32 suites</span></div>
+      <div class="stat"><b>3,192</b><span>offline automation tests / 33 suites</span></div>
       <div class="stat"><b>385</b><span>game + repo unit tests on Ironline Bastion</span></div>
       <div class="stat"><b>0.21.0</b><span>signed Android build, versionCode 22</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="credentials" aria-labelledby="credentials-title">
+    <div class="section-head">
+      <h2 id="credentials-title">IT, cloud &amp; security foundation</h2>
+      <p>Certified infrastructure and security practice, backed by an Ontario College Advanced Diploma at 3.6 GPA with Honours and hands-on client support.</p>
+    </div>
+    <div class="cred-grid">
+      <div class="card">
+        <span class="pill">Certifications · 39 total</span>
+        <h3>Core credentials</h3>
+        <ul class="cred-list">
+          <li><strong>CompTIA A+, Network+, Security+</strong> plus CIOS and CSIS stackable certifications</li>
+          <li><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong></li>
+          <li><strong>Google Cybersecurity Specialization</strong></li>
+          <li><strong>Red Hat System Administration I (RH124)</strong></li>
+          <li><strong>ServiceNow IT Leadership Professional Certificate</strong></li>
+          <li><strong>ISO 27001:2022-Compliant Cybersecurity</strong> (Getting Started + Annex A Controls)</li>
+          <li><strong>Microsoft/LinkedIn Career Essentials</strong> in Cybersecurity and Generative AI; Learning PowerShell</li>
+        </ul>
+        <div class="cred-link-row">
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/emirkancetin/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://www.credly.com/users/emirkan-cetin" target="_blank" rel="noopener">All 39 on Credly ↗</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pill">Experience · education</span>
+        <h3>Operations foundation</h3>
+        <ul class="cred-list">
+          <li><strong>Technical Support Specialist</strong> at Envysion, a Motorola Solutions Company (Dec 2025 – Present) and TEKsystems Canada Corp (Dec 2024 – Dec 2025): Linux support, triage, ticket documentation, escalation.</li>
+          <li><strong>IT Technician</strong> at Compugen Inc (Sep 2023 – Dec 2024): VLAN and ISO-compliant client builds, L1 help desk, remote Active Directory deployments, 30% faster response and 98% client satisfaction.</li>
+          <li><strong>Security System Installer/Integrator</strong> at RapIT Eye Security Integration Inc. (Nov 2022 – May 2023): cameras, access-control ACLs, diagnostics and work-order reporting.</li>
+          <li><strong>Seneca College</strong> — Ontario College Advanced Diploma, Computer Systems Technology; 3.6 GPA with Honours. Azure hybrid-cloud project: VMs, mail, MariaDB, Apache, DNS/DHCP, Wireshark/TCPdump.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -245,6 +289,8 @@
       <h2 id="contact-title">Let's build something reliable.</h2>
       <div class="actions">
         <a class="btn btn-primary" href="mailto:cookieforge.studio@gmail.com">Email CookieForge</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/emirkancetin/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-ghost" href="https://www.credly.com/users/emirkan-cetin" target="_blank" rel="noopener">Credly ↗</a>
         <a class="btn btn-ghost" href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
@@ -256,6 +302,8 @@
     <div>© CookieForge Studio · ECookie007</div>
     <div class="footer-links">
       <a href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/emirkancetin/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.credly.com/users/emirkan-cetin" target="_blank" rel="noopener">Credly</a>
       <a href="privacy.html">Ironline Bastion privacy policy</a>
       <a href="mailto:cookieforge.studio@gmail.com">Email</a>
     </div>
