@@ -3,31 +3,263 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ironline Bastion — Privacy policy</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;line-height:1.5;color:#222;background:#fff;overflow-wrap:anywhere}h2{margin-top:0}h3{margin:18px 0 4px}</style>
+<title>CookieForge — Systems, games &amp; automation</title>
+<meta name="description" content="CookieForge builds self-hosted AI orchestration systems, polished Android games, and automated media pipelines.">
+<meta name="theme-color" content="#0b0d12">
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12161f;
+    --panel-2: #171c27;
+    --line: rgba(255, 255, 255, .09);
+    --text: #f2efe8;
+    --muted: #a8afbd;
+    --gold: #f0c36a;
+    --orange: #ff8c42;
+    --cyan: #67d8f0;
+    --radius: 18px;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; color-scheme: dark; scrollbar-color: #2a3240 #0b0d12; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 500px at 12% -10%, rgba(240, 195, 106, .11), transparent 60%),
+      radial-gradient(800px 500px at 95% 5%, rgba(103, 216, 240, .08), transparent 55%),
+      var(--bg);
+    color: var(--text);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { color: #ffe2a6; }
+  .wrap { width: min(100% - 40px, var(--max)); margin: 0 auto; }
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11, 13, 18, .82);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 800; letter-spacing: .02em; }
+  .brand-mark { width: 26px; height: 26px; border-radius: 8px; background: linear-gradient(135deg, var(--gold), var(--orange)); box-shadow: 0 0 22px rgba(255, 140, 66, .35); }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+  nav a { color: var(--muted); }
+  nav a:hover { color: var(--text); }
+  .hero { padding: 26px 0 34px; }
+  .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 36px; align-items: center; }
+  .hero-panel { padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, var(--panel-2), var(--panel)); }
+  .hero-panel .eyebrow { font-size: 11px; margin-bottom: 10px; color: var(--cyan); }
+  .hero-panel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+  .hero-panel li { font-size: 14px; color: #d7dae2; padding-left: 16px; position: relative; }
+  .hero-panel li::before { content: ''; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+  .hero-panel b { display: block; color: var(--text); font-size: 14px; }
+  .hero-panel span { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { color: var(--gold); font-weight: 800; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 10px; }
+  h1 { font-size: clamp(32px, 4.8vw, 52px); line-height: 1.03; letter-spacing: -.04em; margin: 0 0 12px; max-width: 760px; }
+  h1 span { background: linear-gradient(100deg, var(--gold), var(--orange)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { font-size: clamp(16px, 1.7vw, 19px); color: var(--muted); max-width: 720px; margin: 0 0 18px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 20px; border-radius: 12px; font-weight: 800; border: 1px solid var(--line); }
+  .btn-primary { background: linear-gradient(135deg, var(--gold), var(--orange)); color: #1a1006; border: 0; box-shadow: 0 10px 28px rgba(255, 140, 66, .22); }
+  .btn-primary:hover { color: #170d04; filter: brightness(1.06); }
+  .btn-ghost { background: rgba(255,255,255,.03); color: var(--text); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 0; }
+  .stat { padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.01)); }
+  .stat b { display: block; font-size: 22px; line-height: 1.1; color: var(--text); }
+  .stat span { color: var(--muted); font-size: 13px; }
+  section { padding: 54px 0; }
+  .section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px; }
+  h2 { font-size: clamp(27px, 4vw, 42px); line-height: 1.12; letter-spacing: -.025em; margin: 0; }
+  .section-head p { color: var(--muted); max-width: 520px; margin: 0; }
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, var(--panel-2), var(--panel)); position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; inset: 0 auto auto 0; width: 120px; height: 2px; background: linear-gradient(90deg, var(--gold), transparent); opacity: .8; }
+  .card.wide { grid-column: 1 / -1; }
+  .card h3 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.01em; }
+  .card p { margin: 0 0 14px; color: var(--muted); }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(240, 195, 106, .35); color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+  .tag { font-size: 12px; color: #d9dce4; padding: 4px 9px; border-radius: 8px; background: rgba(255,255,255,.055); border: 1px solid var(--line); }
+  .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .list li { padding-left: 24px; position: relative; color: #d7dae2; }
+  .list li::before { content: "◆"; position: absolute; left: 0; top: 0; color: var(--cyan); font-size: 11px; }
+  .arch { display: grid; grid-template-columns: 1.1fr .9fr; gap: 16px; align-items: stretch; }
+  .diagram { padding: 22px; border-radius: var(--radius); border: 1px solid var(--line); background: radial-gradient(600px 300px at 20% 0%, rgba(103,216,240,.08), transparent 60%), var(--panel); }
+  .flow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 16px; }
+  .node { padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255,255,255,.04); font-weight: 700; font-size: 13px; }
+  .node.gold { border-color: rgba(240,195,106,.45); color: var(--gold); }
+  .node.cyan { border-color: rgba(103,216,240,.45); color: var(--cyan); }
+  .arrow { color: var(--muted); font-size: 18px; }
+  .project-list { display: grid; gap: 14px; }
+  .project { display: grid; grid-template-columns: 92px 1fr; gap: 16px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.025); }
+  .project .num { color: var(--gold); font-weight: 900; font-size: 13px; letter-spacing: .12em; padding-top: 3px; }
+  .project h4 { margin: 0 0 4px; font-size: 17px; }
+  .project p { margin: 0; color: var(--muted); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); }
+  .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 760px) {
+    .wrap { width: min(100% - 28px, var(--max)); }
+    .hero { padding-top: 56px; }
+    .stats, .cards, .arch, .hero-grid { grid-template-columns: 1fr; }
+    .hero-panel { display: none; }
+    .project { grid-template-columns: 1fr; gap: 4px; }
+    nav { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
 </head>
 <body>
-<div class="policy" id="policy">
-<h2>Privacy policy</h2>
-<p><b>Ironline Bastion</b> · last updated 2026-12-08 · developer: CookieForge · contact: <a href="mailto:cookieforge.studio@gmail.com">cookieforge.studio@gmail.com</a></p>
-<h3>What the game stores</h3>
-<p>Your progress (crystals, permanent upgrades, unlocked stages, achievements, collection, unit mastery, personal bests per stage and in Endless, the day’s Endless crystal count, your language choice, Daily Challenge record, daily quest progress and the day’s quest swap), an unfinished run so you can continue it (key mwd.run.v1, deleted when the run ends), your settings (master, effects and music volume, music, vibration, reduced motion, game speed), what you have bought, ad counts and timing, when you were last asked to rate the game and the diagnostic counters below are kept only on this device, in local storage (localStorage; keys mwd-meta-v1, mwd-settings-v1, mwd-ads-v1 and mwd-purchases-v1; a random id for the current session, mwd-session, is used to count ads, and a mark, mwd-counted, so that a session is counted once; both are gone when the app closes). The developer runs no server and receives none of it. The game has no accounts and no chat. Vibration uses the phone's vibration motor only and collects nothing.</p>
-<h3>Diagnostic counters</h3>
-<p>The game counts, on this device only: how many sessions there were, when the first stage was cleared, on which waves runs were lost, how many rewarded ads were watched, and how often the purchase offers were seen and bought. It also keeps the last 10 program errors (time, error message, file and line) in memory until the app closes. Nothing is sent anywhere. If you tap "Export diagnostics" in Settings, these counters and errors are copied to your clipboard or saved as a file, and you decide whether to share it.</p>
-<h3>Ads</h3>
-<p>The free version may show a short full-screen ad (usually 15-30 seconds, skippable after 5) when you leave a run summary (at most 2 in a session and 6 in a day, at least 3 minutes apart); never during your first session and never during a wave. There are no banner ads. Rewarded ads play only when you tap a button that offers one (hold the line once per run, +100 gold between waves, Overdrive during a wave, or 2× crystals after a cleared stage), at most 3 rewarded ads in a session and 8 in a day, and the reward is given only if you watch to the end. Ads are served by Google AdMob. On Android its SDK uses the AD_ID permission (com.google.android.gms.permission.AD_ID) to read the advertising ID. AdMob may collect device identifiers (advertising ID or app set ID), approximate location from the IP address, ad interactions and diagnostics to show, measure and protect ads. Google's policy: https://policies.google.com/technologies/partner-sites</p>
-<h3>Consent</h3>
-<p>In regions that require it (the EEA, the UK and Switzerland) the game asks for your consent through Google's User Messaging Platform (UMP) form before any ad is requested, and Settings shows "Privacy choices" so you can change your answer. Declining still lets you play.</p>
-<h3>Purchases</h3>
-<p>"Remove ads" and the "Starter pack" (400 crystals and a cosmetic pennant) are one-time purchases handled by Google Play (Play Billing); the game never sees your payment details. Remove ads stops full-screen ads and turns rewards into a single tap without an ad. "Restore purchases" asks Google Play again. The game stores only local flags that a purchase exists.</p>
-<h3>Rating the game</h3>
-<p>After your second cleared stage, from your second session, the game may ask you to rate it, at most once in 30 days and never during a battle. "Not now" stops the question for good. The rating itself happens in Google Play, under Google's policy; the game does not see it.</p>
-<h3>Deleting your data</h3>
-<p>Settings → "Erase saved progress" deletes progress, settings, ad timing and the diagnostic counters from this device (purchases are kept so you do not pay twice, and so is your answer to the rating question). Uninstalling removes everything. For data Google collected for ads, use Google's own controls (Ads settings, resetting the advertising ID). Questions about your data: write to the contact address above.</p>
-<h3>Children</h3>
-<p>The game is not directed at children under 13.</p>
-<h3>Changes</h3>
-<p>Changes to this policy will be posted here with a new date.</p>
-</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>CookieForge</span></a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#systems">Systems</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">CookieForge Studio · Solo engineering</p>
+        <h1 id="hero-title">Reliable systems.<br><span>Playable games.</span><br>Automation that ships.</h1>
+        <p class="lede">I build self-hosted AI orchestration, polished Android games, and local media pipelines — with offline tests, explicit safety gates, and measurable results.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">View selected work</a>
+          <a class="btn btn-ghost" href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-ghost" href="mailto:cookieforge.studio@gmail.com">Contact</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="Current focus">
+        <p class="eyebrow">Currently shipping</p>
+        <ul>
+          <li><b>Ironline Bastion 0.21.0</b><span>Signed Android build · 366 tests · balance simulator</span></li>
+          <li><b>Self-hosted agent platform</b><span>Skill routing · bounded subagents · autonomy gate</span></li>
+          <li><b>Short-form media factory</b><span>Content packs · render/QA loop · staged publishing</span></li>
+        </ul>
+      </aside>
+    </div>
+    <div class="stats" aria-label="Project highlights">
+      <div class="stat"><b>3,100+</b><span>offline automation tests / 32 suites</span></div>
+      <div class="stat"><b>385</b><span>game + repo unit tests on Ironline Bastion</span></div>
+      <div class="stat"><b>0.21.0</b><span>signed Android build, versionCode 22</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">Selected work</h2>
+      <p>Three tracks: always-on orchestration, a touch-first mobile game, and a staged short-form media factory.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <span class="pill">Mobile · Android</span>
+        <h3>Ironline Bastion</h3>
+        <p>A portrait merge + wave tower-defense game built in plain JavaScript on HTML5 Canvas and wrapped with Capacitor for Android.</p>
+        <ul class="list">
+          <li>Deterministic 1/60 s simulation, seeded waves, bosses, curses, Daily &amp; Endless modes</li>
+          <li>Tactical Orders: mid-wave Steady / Volley / Bulwark risk–reward stances</li>
+          <li>Forge Runes, formations, combos, English + Turkish, synthesized WebAudio</li>
+          <li>366 game tests + 19 repo tests, balance export, headless browser checks</li>
+        </ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Canvas 2D</span><span class="tag">Capacitor</span><span class="tag">Gradle</span><span class="tag">WebAudio</span></div>
+      </article>
+
+      <article class="card">
+        <span class="pill">AI orchestration</span>
+        <h3>Self-hosted agent platform</h3>
+        <p>An always-on local operator that turns goals into scoped work, checks every risky step, and keeps a testable record of what happened.</p>
+        <ul class="list">
+          <li>Skill routing with scoped tools and offline suites</li>
+          <li>Autonomy gate: act, council, ask, or block</li>
+          <li>Bounded subagents and structured JSON hand-offs</li>
+          <li>Watchdogs for health, backups, isolation and memory hygiene</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">systemd</span><span class="tag">SQLite</span><span class="tag">Git</span><span class="tag">Markdown</span></div>
+      </article>
+
+      <article class="card wide">
+        <span class="pill">Media automation</span>
+        <h3>Automated short-form pipeline</h3>
+        <p>A local production line that turns content packs into staged, QA-checked short videos — without letting publication run unattended.</p>
+        <ul class="list">
+          <li>Story-script and edit-beat-sheet packs with opening audits</li>
+          <li>Cooldown-aware asset library for B-roll, music and SFX</li>
+          <li>Render → QA → repair loop with CPU/RAM caps and per-channel isolation</li>
+          <li>Metrics and feedback loops; uploads stay staged for human approval</li>
+        </ul>
+        <div class="tags"><span class="tag">FFmpeg</span><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">YouTube Shorts</span><span class="tag">Reels</span><span class="tag">TikTok</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="systems" aria-labelledby="systems-title">
+    <div class="section-head">
+      <h2 id="systems-title">Architecture highlights</h2>
+      <p>Small, explicit pieces connected by verification — not a monolith that hopes for the best.</p>
+    </div>
+    <div class="arch">
+      <div class="diagram" aria-label="System flow">
+        <div class="flow">
+          <span class="node gold">Goal</span><span class="arrow">→</span>
+          <span class="node">Autonomy gate</span><span class="arrow">→</span>
+          <span class="node">Scoped work</span><span class="arrow">→</span>
+          <span class="node cyan">Verify</span>
+        </div>
+        <div class="flow">
+          <span class="node">Record</span><span class="arrow">→</span>
+          <span class="node">Learn / tune</span><span class="arrow">→</span>
+          <span class="node gold">Next run</span>
+        </div>
+        <p style="color:var(--muted);margin:10px 0 0;font-size:14px">Risk, spending and publishing are gated by explicit approval. Game balance is exported from the engine and replayed by a bot simulator before tuning ships.</p>
+      </div>
+      <div class="project-list">
+        <div class="project"><div class="num">01</div><div><h4>Verification first</h4><p>Offline tests cover rules, balance, builds, privacy and failure handling. A green check exercises real behaviour.</p></div></div>
+        <div class="project"><div class="num">02</div><div><h4>Local-first data</h4><p>Git, SQLite and Markdown stores. No hidden cloud dependency; secrets stay outside the repository.</p></div></div>
+        <div class="project"><div class="num">03</div><div><h4>Redaction gate</h4><p>Portfolio content is generated from private work through redaction, leak checks and human review.</p></div></div>
+        <div class="project"><div class="num">04</div><div><h4>Human in the loop</h4><p>Anything that spends money, reaches outside the machine, or can't be undone waits for a yes.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="approach" aria-labelledby="approach-title">
+    <div class="section-head">
+      <h2 id="approach-title">How I work</h2>
+      <p>Boring reliability, sharp feedback loops, and interfaces that respect the player.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><h3>Measure, then tune</h3><p>Balance tables live in the engine, export to JSON, and get replayed by a bot simulator against target win-rate bands. Performance and frame budgets are tested, not guessed.</p></article>
+      <article class="card"><h3>Make failure visible</h3><p>Health checkups, explicit error states, capped effect pools, structured logs, and tests that fail when the system stops telling the truth.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-title">
+    <div class="section-head">
+      <h2 id="contact-title">Let's build something reliable.</h2>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:cookieforge.studio@gmail.com">Email CookieForge</a>
+        <a class="btn btn-ghost" href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <div>© CookieForge Studio · ECookie007</div>
+    <div class="footer-links">
+      <a href="https://github.com/ECookie007" target="_blank" rel="noopener">GitHub</a>
+      <a href="privacy.html">Ironline Bastion privacy policy</a>
+      <a href="mailto:cookieforge.studio@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
